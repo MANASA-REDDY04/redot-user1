@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Award, Shield, Users } from 'lucide-react';
-import { TEAM, BUSINESS_INFO } from '/lib/data';
+import { TEAM, BUSINESS_INFO } from '@/lib/data';
 
 export const metadata: Metadata = {
   title: 'About Us',
