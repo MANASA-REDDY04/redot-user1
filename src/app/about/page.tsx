@@ -36,7 +36,7 @@ export default function AboutPage() {
                 RedDot Auto Care was founded by Tony Ricci in 2003 with one simple belief: every car owner deserves honest, transparent, and high-quality automotive care — without the dealership price tag.
               </p>
               <p style={{ color: '#888', fontSize: 15, lineHeight: 1.8, marginBottom: 32 }}>
-                Located in the heart of Blacktown, we've grown from a one-man operation to a team of 8 passionate automotive professionals, servicing thousands of vehicles across Western Sydney every year.
+                Located in the heart of Blacktown, we&apos;ve grown from a one-man operation to a team of 8 passionate automotive professionals, servicing thousands of vehicles across Western Sydney every year.
               </p>
               <div style={{ display: 'flex', gap: 32 }}>
                 {[
